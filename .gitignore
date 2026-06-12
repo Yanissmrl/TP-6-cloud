@@ -28,3 +28,4 @@ dist/
 # IDE (JetBrains / VS Code)
 .idea/
 .vscode/
+./Cleanup/local.settings.json
